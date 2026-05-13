@@ -1,0 +1,131 @@
+
+body{
+background: linear-gradient(#d89292, #a7ace7, rgb(196, 196, 146), rgb(221, 131, 146));
+}
+
+.header{
+    background-color: black;
+    height: 80px;
+    width: 100%;
+    align-items: center;
+    text-decoration: underline;
+}
+
+
+
+
+.id-1{
+    border: 2px solid black;
+    height: 300pxpx;
+    width: 300px;
+    align-items: center;
+    background-color: cadetblue;
+    padding: 10px;
+    margin: 30px;
+    box-shadow: 10px 10px 10px 10px black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: small;
+    font-style: normal;
+    font-weight: none;
+
+}
+.id-2{
+    border: 2px solid black;
+    height: 300pxpx;
+    width: 300px;
+    align-items: center;
+    background-color: cadetblue;
+    padding: 10px;
+    margin: 30px;
+    box-shadow: 10px 10px 10px 10px black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: small;
+    font-style: normal;
+    font-weight: none;
+}
+.id-3{
+    border: 2px solid black;
+    height: 300pxpx;
+    width: 300px;
+    align-items: center;
+    background-color: cadetblue;
+    padding: 10px;
+    margin: 30px;
+    box-shadow: 10px 10px 10px 10px black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: small;
+    font-style: normal;
+    font-weight: none;
+}
+.id-4{
+    border: 2px solid black;
+    height: 300pxpx;
+    width: 300px;
+    align-items: center;
+    background-color: cadetblue;
+    padding: 10px;
+    margin: 30px;
+    box-shadow: 10px 10px 10px 10px black;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: small;
+    font-style: normal;
+    font-weight: none;
+}
+.id-5{
+    border: 2px solid black;
+    height: 300pxpx;
+    width: 300px;
+    align-items: center;
+    background-color: cadetblue;
+    padding: 10px;
+    margin: 30px;
+    filter: drop-shadow(0 0 0.75rem crimson);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: small;
+    font-style: normal;
+    font-weight: none;
+}
+.id-6{
+    border: 2px solid black;
+    height: 300pxpx;
+    width: 300px;
+    align-items: center;
+    background-color: cadetblue;
+    padding: 10px;
+    margin: 30px;
+    filter: drop-shadow(0 0 0.75rem crimson);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: small;
+    font-style: normal;
+    font-weight: none;
+}
+.id-7{
+    border: 2px solid black;
+    height: 300pxpx;
+    width: 300px;
+    align-items: center;
+    background-color: cadetblue;
+    padding: 10px;
+    margin: 30px;
+    filter: drop-shadow(0 0 0.75rem crimson);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: small;
+    font-style: normal;
+    font-weight: none;
+}
+.id-8{
+    border: 2px solid black;
+    height: 300pxpx;
+    width: 300px;
+    align-items: center;
+    background-color: cadetblue;
+    padding: 10px;
+    margin: 30px;
+    filter: drop-shadow(0 0 0.75rem crimson);
+    font-family: 'Times New Roman', Times, serif;
+    font-size: small;
+    font-style: normal;
+    font-weight: none;
+}
+
+
